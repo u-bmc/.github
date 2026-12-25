@@ -1,5 +1,7 @@
 # Make **Waves** in your Data Center
 
+> **u-bmc is no longer maintained and this organization is archived.** Its spiritual successor is [Cairn](https://github.com/kyanitecomputer/cairn), a bare-metal BMC OS in Go. Cairn is a new code base for other boards, not an upgrade for u-bmc, and still experimental.
+
 u-bmc is an open-source Linux platform purpose-built for Baseboard Management
 Controllers. Everything lives in a single monorepo
 ([u-bmc/u-bmc](https://github.com/u-bmc/u-bmc)), forming what we call a _neo-monolith_: a tightly integrated
